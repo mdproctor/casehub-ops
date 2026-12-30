@@ -1,6 +1,6 @@
 org: casehubio
 build:
   provider: maven
-  java-version: '21'
+  java-version: '22'
   artifact-group: io/casehub
   cache-source: casehubio/casehub-all
